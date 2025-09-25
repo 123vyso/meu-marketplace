@@ -1,0 +1,19 @@
+{
+  "name": "meu-marketplace",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "prisma:generate": "npx prisma generate",
+    "prisma:dbpush": "npx prisma db push"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.19.1",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4",
+    "prisma": "^5.19.1"
+  }
+}
